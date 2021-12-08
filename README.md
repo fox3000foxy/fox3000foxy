@@ -271,97 +271,103 @@ Independent Developer passionate about building things with code.<br>
 
 </div>
 
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!-- ║  ⭐ MY FAVORITES — HAND-PICKED GEMS                         ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
-
-<div align="center">
-<!-- <table><tr><td align="center"> -->
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="18" /> &nbsp;My Favorites — <i>Hand-Picked Gems</i></h3>
-<!-- </td></tr></table> -->
-</div>
-
 <div align="center">
 
-[![email-autoreply](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=email-autoreply&theme=tokyonight)](https://github.com/fox3000foxy/email-autoreply) [![hologram-smart-miku](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=hologram-smart-miku&theme=tokyonight)](https://github.com/fox3000foxy/hologram-smart-miku) [![ImmersiveManhunt](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=ImmersiveManhunt&theme=tokyonight)](https://github.com/fox3000foxy/ImmersiveManhunt) [![tor-fetch](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=tor-fetch&theme=tokyonight)](https://github.com/fox3000foxy/tor-fetch) [![VPN-GUI](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=VPN-GUI&theme=tokyonight)](https://github.com/fox3000foxy/VPN-GUI) [![redondancy-systems](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=redondancy-systems&theme=tokyonight)](https://github.com/fox3000foxy/redondancy-systems) [![remote-opencode](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=remote-opencode&theme=tokyonight)](https://github.com/fox3000foxy/remote-opencode) [![roxify](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=roxify&theme=tokyonight)](https://github.com/fox3000foxy/roxify) [![wordpress-honeypot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=wordpress-honeypot&theme=tokyonight)](https://github.com/fox3000foxy/wordpress-honeypot) [![vtuber-camera-javascript](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=vtuber-camera-javascript&theme=tokyonight)](https://github.com/fox3000foxy/vtuber-camera-javascript) [![typescript-virtual-container](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=typescript-virtual-container&theme=tokyonight)](https://github.com/fox3000foxy/typescript-virtual-container) [![nausicaa-game.github.io](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=nausicaa-game.github.io&theme=tokyonight)](https://github.com/fox3000foxy/nausicaa-game.github.io) [![bareiron](https://github-readme-stats-fast.vercel.app/api/pin/?username=p2r3&repo=bareiron&theme=tokyonight)](https://github.com/p2r3/bareiron) [![OVPN-Configs-scraper](https://github-readme-stats-fast.vercel.app/api/pin/?username=Croissant-API&repo=OVPN-Configs-scraper&theme=tokyonight)](https://github.com/Croissant-API/OVPN-Configs-scraper)
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="18" /> My Favorites — <i>Hand-Picked Gems</i></h3>
+
+[![Flamingo](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Flamingo&theme=tokyonight)](https://github.com/fox3000foxy/Flamingo) [![Voracle](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Voracle&theme=tokyonight)](https://github.com/fox3000foxy/Voracle) [![LeanMCP](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=LeanMCP&theme=tokyonight)](https://github.com/fox3000foxy/LeanMCP) [![auroflow](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=auroflow&theme=tokyonight)](https://github.com/fox3000foxy/auroflow) [![piper-bank](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=piper-bank&theme=tokyonight)](https://github.com/fox3000foxy/piper-bank)
 
 </div>
 
 <br/>
 
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!-- ║  🏆  TOP SHELF — SHOWCASE (full width, premium display)    ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
-
 <div align="center">
-<!-- <table><tr><td align="center"> -->
+
 <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="18" /> Top Shelf — <i>Most Starred</i></h3>
-<!-- </td></tr></table> -->
-</div>
 
-<div align="center">
-
-[![ImmersiveManhunt](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=ImmersiveManhunt&theme=tokyonight)](https://github.com/fox3000foxy/ImmersiveManhunt) [![hologram-smart-miku](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=hologram-smart-miku&theme=tokyonight)](https://github.com/fox3000foxy/hologram-smart-miku) [![email-autoreply](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=email-autoreply&theme=tokyonight)](https://github.com/fox3000foxy/email-autoreply) [![vtuber-camera-javascript](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=vtuber-camera-javascript&theme=tokyonight)](https://github.com/fox3000foxy/vtuber-camera-javascript) [![online_mario](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=online_mario&theme=tokyonight)](https://github.com/fox3000foxy/online_mario) [![nausicaa-game.github.io](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=nausicaa-game.github.io&theme=tokyonight)](https://github.com/fox3000foxy/nausicaa-game.github.io)
+[![ImmersiveManhunt](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=ImmersiveManhunt&theme=tokyonight)](https://github.com/fox3000foxy/ImmersiveManhunt) [![piper-bank](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=piper-bank&theme=tokyonight)](https://github.com/fox3000foxy/piper-bank) [![hologram-smart-miku](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=hologram-smart-miku&theme=tokyonight)](https://github.com/fox3000foxy/hologram-smart-miku) [![bareiron](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=bareiron&theme=tokyonight)](https://github.com/fox3000foxy/bareiron) [![chatbots](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=chatbots&theme=tokyonight)](https://github.com/fox3000foxy/chatbots) [![email-autoreply](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=email-autoreply&theme=tokyonight)](https://github.com/fox3000foxy/email-autoreply) [![fox3000foxy](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy) [![fox3000foxy.github.io](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy.github.io&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy.github.io)
 
 </div>
-
-<!-- <div align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div> -->
 
 <br/>
 
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!-- ║  SHELF 2 — Games, Bots & AI                                 ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
-
 <div align="center">
 
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="18" /> Games & Minecraft — 13 books</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microphone.png" width="18" /> Audio & Voice — 6 books</h3>
 
-<div align="center">
-
-[![online_mario](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=online_mario&theme=tokyonight)](https://github.com/fox3000foxy/online_mario) [![superMarioMaker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=superMarioMaker&theme=tokyonight)](https://github.com/fox3000foxy/superMarioMaker) [![ImmersiveManhunt](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=ImmersiveManhunt&theme=tokyonight)](https://github.com/fox3000foxy/ImmersiveManhunt) [![konosuba-rpg](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=konosuba-rpg&theme=tokyonight)](https://github.com/fox3000foxy/konosuba-rpg) [![DungeonsInstances](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=DungeonsInstances&theme=tokyonight)](https://github.com/fox3000foxy/DungeonsInstances) [![SMPsystm](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=SMPsystm&theme=tokyonight)](https://github.com/fox3000foxy/SMPsystm) [![MaceBot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=MaceBot&theme=tokyonight)](https://github.com/fox3000foxy/MaceBot) [![sentient-mannequins-datapack](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=sentient-mannequins-datapack&theme=tokyonight)](https://github.com/fox3000foxy/sentient-mannequins-datapack) [![cape-mod](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=cape-mod&theme=tokyonight)](https://github.com/fox3000foxy/cape-mod) [![nausicaa-game.github.io](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=nausicaa-game.github.io&theme=tokyonight)](https://github.com/fox3000foxy/nausicaa-game.github.io) [![AutoUnloadWorlds](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=AutoUnloadWorlds&theme=tokyonight)](https://github.com/fox3000foxy/AutoUnloadWorlds) [![doomLaya](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=doomLaya&theme=tokyonight)](https://github.com/fox3000foxy/doomLaya) [![timeless-esports](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=timeless-esports&theme=tokyonight)](https://github.com/fox3000foxy/timeless-esports)
+[![Flamingo](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Flamingo&theme=tokyonight)](https://github.com/fox3000foxy/Flamingo) [![Voracle](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Voracle&theme=tokyonight)](https://github.com/fox3000foxy/Voracle) [![piper-bank](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=piper-bank&theme=tokyonight)](https://github.com/fox3000foxy/piper-bank) [![piperbot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=piperbot&theme=tokyonight)](https://github.com/fox3000foxy/piperbot) [![piper-vercel](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=piper-vercel&theme=tokyonight)](https://github.com/fox3000foxy/piper-vercel) [![piper-interactions-worker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=piper-interactions-worker&theme=tokyonight)](https://github.com/fox3000foxy/piper-interactions-worker)
 
 </div>
-
-
-<div align="center">
-
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="18" /> Bots & AI — 8 books</h3>
-
-<div align="center">
-
-[![ANNA](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=ANNA&theme=tokyonight)](https://github.com/fox3000foxy/ANNA) [![RVC-Discord-Bot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=RVC-Discord-Bot&theme=tokyonight)](https://github.com/fox3000foxy/RVC-Discord-Bot) [![remote-opencode](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=remote-opencode&theme=tokyonight)](https://github.com/fox3000foxy/remote-opencode) [![opencode-chat-bridge](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=opencode-chat-bridge&theme=tokyonight)](https://github.com/fox3000foxy/opencode-chat-bridge) [![chatbots](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=chatbots&theme=tokyonight)](https://github.com/fox3000foxy/chatbots) [![eleven-gen](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=eleven-gen&theme=tokyonight)](https://github.com/fox3000foxy/eleven-gen) [![doomLaya](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=doomLaya&theme=tokyonight)](https://github.com/fox3000foxy/doomLaya) [![hatsunemiku-aimlchatbot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=hatsunemiku-aimlchatbot&theme=tokyonight)](https://github.com/fox3000foxy/hatsunemiku-aimlchatbot)
-
-</div>
-
 
 <br/>
 
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!-- ║  SHELF 3 — Web & Tools                                      ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+<div align="center">
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="18" /> Systems & Infrastructure — 7 books</h3>
+
+[![LeanMCP](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=LeanMCP&theme=tokyonight)](https://github.com/fox3000foxy/LeanMCP) [![auroflow](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=auroflow&theme=tokyonight)](https://github.com/fox3000foxy/auroflow) [![auroflow-engine](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=auroflow-engine&theme=tokyonight)](https://github.com/fox3000foxy/auroflow-engine) [![auroflow-instance](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=auroflow-instance&theme=tokyonight)](https://github.com/fox3000foxy/auroflow-instance) [![raspi4-docker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=raspi4-docker&theme=tokyonight)](https://github.com/fox3000foxy/raspi4-docker) [![super-duper-couscous](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=super-duper-couscous&theme=tokyonight)](https://github.com/fox3000foxy/super-duper-couscous) [![i-am-steve](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=i-am-steve&theme=tokyonight)](https://github.com/fox3000foxy/i-am-steve)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="18" /> AI & Algorithms — 4 books</h3>
+
+[![goth-mommy](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=goth-mommy&theme=tokyonight)](https://github.com/fox3000foxy/goth-mommy) [![sabaki-jailbreak-detection](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=sabaki-jailbreak-detection&theme=tokyonight)](https://github.com/fox3000foxy/sabaki-jailbreak-detection) [![doomLaya](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=doomLaya&theme=tokyonight)](https://github.com/fox3000foxy/doomLaya) [![trading-model](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=trading-model&theme=tokyonight)](https://github.com/fox3000foxy/trading-model)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="18" /> Games & Minecraft — 1 books</h3>
+
+[![cape-mod](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=cape-mod&theme=tokyonight)](https://github.com/fox3000foxy/cape-mod)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="18" /> Bots & Automation — 3 books</h3>
+
+[![remote-opencode](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=remote-opencode&theme=tokyonight)](https://github.com/fox3000foxy/remote-opencode) [![opencode-chat-bridge](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=opencode-chat-bridge&theme=tokyonight)](https://github.com/fox3000foxy/opencode-chat-bridge) [![chatbots](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=chatbots&theme=tokyonight)](https://github.com/fox3000foxy/chatbots)
+
+</div>
+
+<br/>
 
 <div align="center">
 
 <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" width="18" /> Web & Sites — 6 books</h3>
 
-<div align="center">
-
-[![fox3000foxy.github.io](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy.github.io&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy.github.io) [![fox3000foxy.github.io-legacy](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy.github.io-legacy&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy.github.io-legacy) [![fox3000foxy](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy) [![belle-delphine-site](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=belle-delphine-site&theme=tokyonight)](https://github.com/fox3000foxy/belle-delphine-site) [![panoramaViewer](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=panoramaViewer&theme=tokyonight)](https://github.com/fox3000foxy/panoramaViewer) [![timeless-esports](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=timeless-esports&theme=tokyonight)](https://github.com/fox3000foxy/timeless-esports)
+[![fox3000foxy.github.io](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy.github.io&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy.github.io) [![fox3000foxy.github.io-legacy](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy.github.io-legacy&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy.github.io-legacy) [![fox3000foxy](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=fox3000foxy&theme=tokyonight)](https://github.com/fox3000foxy/fox3000foxy) [![belle-delphine-site](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=belle-delphine-site&theme=tokyonight)](https://github.com/fox3000foxy/belle-delphine-site) [![balade-extension](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=balade-extension&theme=tokyonight)](https://github.com/fox3000foxy/balade-extension) [![email-assets](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=email-assets&theme=tokyonight)](https://github.com/fox3000foxy/email-assets)
 
 </div>
 
+<br/>
 
 <div align="center">
 
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="18" /> Tools & Utilities — 23 books</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="18" /> Tools & Utilities — 6 books</h3>
 
-<div align="center">
-
-[![FakeData-npm](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=FakeData-npm&theme=tokyonight)](https://github.com/fox3000foxy/FakeData-npm) [![tor-fetch](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=tor-fetch&theme=tokyonight)](https://github.com/fox3000foxy/tor-fetch) [![redondancy-systems](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=redondancy-systems&theme=tokyonight)](https://github.com/fox3000foxy/redondancy-systems) [![VPN-GUI](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=VPN-GUI&theme=tokyonight)](https://github.com/fox3000foxy/VPN-GUI) [![Ts-Project-Maker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Ts-Project-Maker&theme=tokyonight)](https://github.com/fox3000foxy/Ts-Project-Maker) [![typescript-virtual-container](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=typescript-virtual-container&theme=tokyonight)](https://github.com/fox3000foxy/typescript-virtual-container) [![vtuber-camera-javascript](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=vtuber-camera-javascript&theme=tokyonight)](https://github.com/fox3000foxy/vtuber-camera-javascript) [![deploy-from-private-to-github-pages](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=deploy-from-private-to-github-pages&theme=tokyonight)](https://github.com/fox3000foxy/deploy-from-private-to-github-pages) [![forms2roles](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=forms2roles&theme=tokyonight)](https://github.com/fox3000foxy/forms2roles) [![2gf](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=2gf&theme=tokyonight)](https://github.com/fox3000foxy/2gf) [![roxify](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=roxify&theme=tokyonight)](https://github.com/fox3000foxy/roxify) [![trading-model](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=trading-model&theme=tokyonight)](https://github.com/fox3000foxy/trading-model) [![wordpress-honeypot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=wordpress-honeypot&theme=tokyonight)](https://github.com/fox3000foxy/wordpress-honeypot) [![express-honeypot-middleware](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=express-honeypot-middleware&theme=tokyonight)](https://github.com/fox3000foxy/express-honeypot-middleware) [![email-autoreply](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=email-autoreply&theme=tokyonight)](https://github.com/fox3000foxy/email-autoreply) [![palpo](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=palpo&theme=tokyonight)](https://github.com/fox3000foxy/palpo) [![CorridorKey](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=CorridorKey&theme=tokyonight)](https://github.com/fox3000foxy/CorridorKey) [![character-factory](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=character-factory&theme=tokyonight)](https://github.com/fox3000foxy/character-factory) [![valorant-short-maker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=valorant-short-maker&theme=tokyonight)](https://github.com/fox3000foxy/valorant-short-maker) [![Volets-Somfy-RTS](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Volets-Somfy-RTS&theme=tokyonight)](https://github.com/fox3000foxy/Volets-Somfy-RTS) [![repo-to-vps](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=repo-to-vps&theme=tokyonight)](https://github.com/fox3000foxy/repo-to-vps) [![i-am-steve](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=i-am-steve&theme=tokyonight)](https://github.com/fox3000foxy/i-am-steve) [![they-were-here](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=they-were-here&theme=tokyonight)](https://github.com/fox3000foxy/they-were-here)
+[![FakeData-npm](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=FakeData-npm&theme=tokyonight)](https://github.com/fox3000foxy/FakeData-npm) [![palpo](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=palpo&theme=tokyonight)](https://github.com/fox3000foxy/palpo) [![roxify](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=roxify&theme=tokyonight)](https://github.com/fox3000foxy/roxify) [![valorant-short-maker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=valorant-short-maker&theme=tokyonight)](https://github.com/fox3000foxy/valorant-short-maker) [![Volets-Somfy-RTS](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Volets-Somfy-RTS&theme=tokyonight)](https://github.com/fox3000foxy/Volets-Somfy-RTS) [![wordpress-honeypot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=wordpress-honeypot&theme=tokyonight)](https://github.com/fox3000foxy/wordpress-honeypot)
 
 </div>
 
+<br/>
+
+<div align="center">
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="18" /> Legacy Collection — 32 archived books</h3>
+
+[![2gf](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=2gf&theme=tokyonight)](https://github.com/fox3000foxy/2gf) [![ANNA](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=ANNA&theme=tokyonight)](https://github.com/fox3000foxy/ANNA) [![AutoUnloadWorlds](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=AutoUnloadWorlds&theme=tokyonight)](https://github.com/fox3000foxy/AutoUnloadWorlds) [![CorridorKey](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=CorridorKey&theme=tokyonight)](https://github.com/fox3000foxy/CorridorKey) [![DungeonsInstances](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=DungeonsInstances&theme=tokyonight)](https://github.com/fox3000foxy/DungeonsInstances) [![ImmersiveManhunt](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=ImmersiveManhunt&theme=tokyonight)](https://github.com/fox3000foxy/ImmersiveManhunt) [![MaceBot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=MaceBot&theme=tokyonight)](https://github.com/fox3000foxy/MaceBot) [![RVC-Discord-Bot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=RVC-Discord-Bot&theme=tokyonight)](https://github.com/fox3000foxy/RVC-Discord-Bot) [![SMPsystm](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=SMPsystm&theme=tokyonight)](https://github.com/fox3000foxy/SMPsystm) [![Ts-Project-Maker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=Ts-Project-Maker&theme=tokyonight)](https://github.com/fox3000foxy/Ts-Project-Maker) [![VPN-GUI](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=VPN-GUI&theme=tokyonight)](https://github.com/fox3000foxy/VPN-GUI) [![character-factory](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=character-factory&theme=tokyonight)](https://github.com/fox3000foxy/character-factory) [![deploy-from-private-to-github-pages](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=deploy-from-private-to-github-pages&theme=tokyonight)](https://github.com/fox3000foxy/deploy-from-private-to-github-pages) [![eleven-gen](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=eleven-gen&theme=tokyonight)](https://github.com/fox3000foxy/eleven-gen) [![email-autoreply](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=email-autoreply&theme=tokyonight)](https://github.com/fox3000foxy/email-autoreply) [![express-honeypot-middleware](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=express-honeypot-middleware&theme=tokyonight)](https://github.com/fox3000foxy/express-honeypot-middleware) [![forms2roles](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=forms2roles&theme=tokyonight)](https://github.com/fox3000foxy/forms2roles) [![hatsunemiku-aimlchatbot](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=hatsunemiku-aimlchatbot&theme=tokyonight)](https://github.com/fox3000foxy/hatsunemiku-aimlchatbot) [![hologram-smart-miku](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=hologram-smart-miku&theme=tokyonight)](https://github.com/fox3000foxy/hologram-smart-miku) [![konosuba-rpg](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=konosuba-rpg&theme=tokyonight)](https://github.com/fox3000foxy/konosuba-rpg) [![nausicaa-game.github.io](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=nausicaa-game.github.io&theme=tokyonight)](https://github.com/fox3000foxy/nausicaa-game.github.io) [![online_mario](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=online_mario&theme=tokyonight)](https://github.com/fox3000foxy/online_mario) [![panoramaViewer](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=panoramaViewer&theme=tokyonight)](https://github.com/fox3000foxy/panoramaViewer) [![redondancy-systems](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=redondancy-systems&theme=tokyonight)](https://github.com/fox3000foxy/redondancy-systems) [![repo-to-vps](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=repo-to-vps&theme=tokyonight)](https://github.com/fox3000foxy/repo-to-vps) [![sentient-mannequins-datapack](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=sentient-mannequins-datapack&theme=tokyonight)](https://github.com/fox3000foxy/sentient-mannequins-datapack) [![superMarioMaker](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=superMarioMaker&theme=tokyonight)](https://github.com/fox3000foxy/superMarioMaker) [![they-were-here](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=they-were-here&theme=tokyonight)](https://github.com/fox3000foxy/they-were-here) [![timeless-esports](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=timeless-esports&theme=tokyonight)](https://github.com/fox3000foxy/timeless-esports) [![tor-fetch](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=tor-fetch&theme=tokyonight)](https://github.com/fox3000foxy/tor-fetch) [![typescript-virtual-container](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=typescript-virtual-container&theme=tokyonight)](https://github.com/fox3000foxy/typescript-virtual-container) [![vtuber-camera-javascript](https://github-readme-stats-fast.vercel.app/api/pin/?username=fox3000foxy&repo=vtuber-camera-javascript&theme=tokyonight)](https://github.com/fox3000foxy/vtuber-camera-javascript)
+
+</div>
 
 <br/>
 
@@ -375,13 +381,13 @@ Independent Developer passionate about building things with code.<br>
 
 <div align="center">
 
-The main account now only hosts active projects. Everything else moved to its own home:
+The main account hosts current projects and selected historical repositories. Other projects have their own homes:
 
 | | Org | What lives there |
 |---|---|---|
-| 🗑️ | <a href="https://github.com/fox3000foxy-junk"><b>fox3000foxy-junk</b></a> | Tests, experiments & drafts — 67 repos, not maintained |
-| 📦 | <a href="https://github.com/fox3000foxy-outdated"><b>fox3000foxy-outdated</b></a> | Superseded & abandoned projects — 59 repos, archived |
-| 🏆 | <a href="https://github.com/fox3000foxy-trophies"><b>fox3000foxy-trophies</b></a> | First contributions & sentimental projects — 22 repos, archived |
+| 🗑️ | <a href="https://github.com/fox3000foxy-junk"><b>fox3000foxy-junk</b></a> | Tests, experiments & drafts — 68 repos, not maintained |
+| 📦 | <a href="https://github.com/fox3000foxy-outdated"><b>fox3000foxy-outdated</b></a> | Superseded & abandoned projects — 60 repos, archived |
+| 🏆 | <a href="https://github.com/fox3000foxy-trophies"><b>fox3000foxy-trophies</b></a> | First contributions & sentimental projects — 23 repos, archived |
 
 </div>
 
